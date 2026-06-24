@@ -1,0 +1,577 @@
+/* links  */@import url(https://fonts.googleapis.com/css?family=Poppins:100,100italic,200,200italic,300,300italic,regular,italic,500,500italic,600,600italic,700,700italic,800,800italic,900,900italic);
+
+@import url(https://fonts.googleapis.com/css?family=Fraunces:100,200,300,regular,500,600,700,800,900,100italic,200italic,300italic,italic,500italic,600italic,700italic,800italic,900italic);
+
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+body {
+    font-family: "Poppins", sans-serif;
+    overflow-x: hidden;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+nav {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-top: 1rem;
+    position: fixed;
+    top: 20;
+    left: 50%;
+    transform: translateX(-50%);
+    /* width: 100%;
+    max-width: 500px; */
+    z-index: 100;
+    text-align: center;
+    width: 100%;
+    max-width: 450px;
+    padding: 0 10px;
+    gap: 30px;
+    border-radius: 500px;
+    background: #FDF6EE;
+    height: 50px;
+    box-shadow: rgba(50, 50, 93, 0.25)
+    0px 2px 5px -1px, rgba(0, 0, 0, 0.3)
+    0px 1px 3px -1px;
+}
+
+.Main-Nav {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 20px;
+}
+.Main-Nav p {
+    font-weight: bold;
+    font-size: 1rem;
+    font-family: serif;
+
+}
+.btn-class {
+    padding-left: 10px;
+}
+.btn {
+    padding: 10px 25px;
+    border-radius: 500px;
+    background: black;
+    font-size: 15px;
+    font-weight: bold;
+    outline: none;
+    border: none;
+    cursor: pointer;
+    color: white;;
+}
+.btn:hover {
+    transform: scale(1.05);
+    background: grey;
+    color: white;
+}
+.list ul {
+    display: flex;
+    list-style: none;
+    gap: 20px;
+}
+.list ul li a {
+    color: black;
+    text-decoration: none;
+}
+.list ul li a:hover {
+    color: gray;
+    transform: scale(1.05);
+}
+/* === Next part ===  */
+/* === section first ==== */
+
+/* .First-section {
+    padding-top: 8rem;
+} */
+
+/* == main == */
+.main {
+    background: #F7F0E8;
+    /* width: 100%; */
+    max-width: 100%;
+    margin: 0 5%;
+    min-height: 100vh;
+    border-radius: 20px;
+}
+
+.container {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 8rem 5%;
+    gap: 50px;
+}
+/* == left part == */
+.left-part {
+    flex: 1;
+    /* width: 50%; */
+    padding-right: 5rem;
+}
+
+.left-part-first {
+    color: #B84C08;
+}
+.left-part p {
+    color: gray;
+}
+.left-part h1 {
+    font-size: 4rem;
+    line-height: 1.4;
+    font-weight: bold;
+    font-family: "Fraunces";
+    padding-top: 1rem;
+    padding-bottom: 1rem;
+
+}
+
+.left-part .left-part-btn {
+    display: flex;
+    gap: 20px;
+    padding-top: 2rem;
+}
+
+.left-part-btn .one {
+    padding: 15px 30px;
+    background: black;
+    color: white;
+    border: none;
+    outline: none;
+    border-radius: 500px;
+    font-size: 15px;
+    font-weight: bold;
+}
+.left-part-btn .one:hover {
+    transform: scale(1.05);
+    cursor: grab;
+    background: green;
+}
+.two {
+padding: 15px 20px;
+    background: white;
+    color: black;
+    border: none;
+    box-shadow: rgba(60, 64, 67, 0.3)
+    0px 1px 2px 0px, rgba(60, 64, 67, 0.15) 
+    0px 1px 3px 1px;
+    outline: none;
+    border-radius: 500px;
+    font-size: 15px;
+}
+.two:hover {
+    transform: scale(1.05);
+    cursor: pointer;
+    background: lightgray;
+}
+/* == right part == */
+.right-part {
+    /* width: 50%; */
+    flex: 1;
+}
+.right-img img {
+    width: 100%;
+    /* max-width: 400px; */
+    max-width: 500px;
+    height: 400px;
+    border-radius: 20px;
+}
+.right-part img:hover {
+    cursor: pointer;
+    transform: scale(1.05);
+    overflow: hidden;
+    transition: all 0.3s ease-out;
+}
+/* === section end here === */
+/* === section starts here: === second one 
+   === Let's move out === */
+
+.Second-section {
+    padding: 3rem 5%;
+
+}
+.second-section-title {
+    text-align: left;
+}
+.second-section-title h1 {
+    font-size: 3.5rem;
+    font-family: "Fraunces";
+}
+.second-section-title p {
+    padding-top: 1rem;
+    color: gray;
+    
+}
+.second-card-part-container {
+    padding-top: 3rem;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 20px;
+    padding-top: 3rem;
+
+}
+.second-card-part-container .card {
+    box-shadow: rgba(0, 0, 0, 0.1)
+    0px 0px 5px 0px, rgba(0, 0, 0, 0.1)
+    0px 0px 1px 0px;
+    background: lightgray;
+    width: 100%;
+    border-radius: 10px;
+    height: 350px;
+    padding: 2rem;
+    background: #F1EAE1;
+    border: 1px solid lightgray;
+    transition: all 0.5s ease-out;
+}
+.card ul {
+    padding-left: 1rem;
+    color: #B84C08;
+}
+.card ul li {
+    font-weight: bold;
+}
+
+.card h3 {
+    font-family: "Fraunces";
+    font-size: 2rem;
+    padding-top: 1rem;
+}
+.card p {
+    padding-top: 1rem;
+    color: gray;
+}
+.card:hover {
+    transform: translateY(-20px);
+    cursor:grabbing;
+}
+/* === third section === */
+.section-third {
+    margin: 4rem 5%;
+    box-shadow: rgba(0, 0, 0, 0.1)
+    0px 0px 5px 0px, rgba(0, 0, 0, 0.1)
+    0px 0px 1px 0px;
+    padding: 0 5%;
+    border-radius: 10px;
+    background: #F1EAE1;
+}
+.third-container {
+    display: flex;
+    align-content: center;
+    justify-content: space-between;
+    padding: 1rem ;
+    height: 350px;
+}
+.left-third-part {
+    padding-right: 1rem;
+    width: 70%;
+}
+.left-third-part h1 {
+    font-size: 3.5rem;
+    font-family: "Fraunces";
+    padding-top: 1.5rem;
+}
+.left-third-part p {
+    padding-top: 1rem;
+    color: gray;
+    font-size: 1rem;
+    /* padding-bottom: 1rem; */
+}
+/* === right third part === */
+.right-third-part {
+    /* padding-left: 1rem; */
+    display: flex;
+    width: 50%;
+    align-items: center;
+    justify-content: center;
+    padding-top: 1rem;
+    padding-left: 1rem;
+}
+.card-third-part {
+    box-shadow: rgba(0, 0, 0, 0.1)
+    0px 0px 5px 0px, rgba(0, 0, 0, 0.1)
+    0px 0px 1px 0px;
+    background: #FCF6EE;
+    border-radius: 20px;
+    padding: 2rem;
+    height: 100%;
+    max-height: 250px;
+    transition: all 0.3s ease-out;
+}
+.card-third-part:hover {
+    transform: translateX(-20px);
+}
+.card-third-part ul {
+    padding-left: 1rem;
+}
+.card-third-part ul li {
+    color: #B84C08;
+}
+.card-third-part p {
+    padding-top: 1.5rem;
+    color: #6B6661;
+}
+.card-third-part .third-part-btn {
+    padding-top: 2rem;
+}
+.third-part-btn .third-btn {
+    width: 100%;
+    padding: 15px;
+    border-radius: 500px;
+    border: none;
+    outline: none;
+    background: black;
+    color: white;
+    transition: all ease-in-out 0.2s;
+    cursor: grabbing;
+    font-size: 1rem;
+    font-weight: bold;
+
+}
+.third-btn:hover {
+    transform: scale(1.05)_;
+    background: gray;
+}
+/* === third section Done !!! === */
+/* === Fourth section Starts here: === */
+
+/* == Footer Starts here: === */
+footer .container-footer {
+    background: black;
+    color: white;
+    display: flex;
+    align-items: center;
+    min-height: 350px;
+    border-radius: 20px;
+    margin: 0 5%;
+    padding: 1rem 5%;
+    justify-content: space-between;
+}
+.left-footer-part h1 {
+    padding-top: 3rem;
+    font-size: 4rem;
+    font-family: "Fraunces";
+}
+.left-footer-part p {
+    color: #6B6661;
+    padding-top: 1rem;
+}
+/* === right footer part === */
+
+.right-footer-part .footer-card{
+    box-shadow: 0 0 5px white;
+    padding: 2rem;
+    min-height: 250px;
+    border-radius: 20px;
+    transition: all 0.3s ease-in;
+    cursor: pointer;
+    padding-top: 1rem;
+}
+.footer-card ul {
+    padding-left: 1rem;
+    color: #B84C08;
+    font-size: 1rem;
+}
+.footer-card ul li {
+    padding-top: 1rem;
+}
+.footer-card h3 {
+    font-family: "Fraunces";
+    font-size: 2rem;
+}
+.footer-card p {
+    padding-top: 1rem;
+    color: #6B6661;
+}
+.footer-card:hover {
+    transform: translateY(-20px);
+}
+/* === The very Last Part === */
+/* === God bless === */
+.last-footer-part {
+    padding: 3rem 5%;
+}
+.footer-title h1 {
+    font-family: "Fraunces";
+    font-size: 3rem;
+    border-bottom: 1px solid gray;
+    padding-bottom: 1rem;
+}
+.last-footer-contianer {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding-top: 1rem;
+}
+.last-footer-contianer .text1,.text2 {
+    color: gray;
+}
+.all-container-footer {
+    padding: 5rem 5%;
+    
+}
+
+
+/* ===========================
+   RESPONSIVE DESIGN
+=========================== */
+
+@media screen and (max-width: 768px){
+
+    /* ===================
+       NAVBAR
+    =================== */
+
+    nav{
+        width:95%;
+        max-width:95%;
+        height:auto;
+        padding:10px;
+    }
+
+    .Main-Nav{
+        width:100%;
+        gap:10px;
+        flex-wrap:wrap;
+        justify-content:center;
+    }
+
+    .list ul{
+        gap:12px;
+        flex-wrap:wrap;
+        justify-content:center;
+    }
+
+    .btn{
+        padding:10px 18px;
+    }
+
+    /* ===================
+       HERO SECTION
+    =================== */
+
+    .container{
+        flex-direction:column;
+        padding:8rem 1rem 3rem;
+        text-align:center;
+    }
+
+    .left-part{
+        padding-right:0;
+    }
+
+    .left-part h1{
+        font-size:2.8rem;
+        line-height:1.2;
+    }
+
+    .left-part-btn{
+        justify-content:center;
+        flex-wrap:wrap;
+    }
+
+    .right-img img{
+        max-width:100%;
+        height:auto;
+    }
+
+    /* ===================
+       SECOND SECTION
+    =================== */
+
+    .second-section-title h1{
+        font-size:2.5rem;
+    }
+
+    .second-section-title p br{
+        display:none;
+    }
+
+    .second-card-part-container{
+        flex-direction:column;
+    }
+
+    .second-card-part-container .card{
+        height:auto;
+    }
+
+    .card h3{
+        font-size:1.8rem;
+    }
+
+    /* ===================
+       THIRD SECTION
+    =================== */
+
+    .third-container{
+        flex-direction:column;
+        height:auto;
+        gap:30px;
+    }
+
+    .left-third-part{
+        width:100%;
+        padding-right:0;
+    }
+
+    .left-third-part h1{
+        font-size:2.5rem;
+    }
+
+    .right-third-part{
+        width:100%;
+        padding-left:0;
+    }
+
+    .card-third-part{
+        width:100%;
+        max-height:none;
+    }
+
+    /* ===================
+       FOOTER
+    =================== */
+
+    footer .container-footer{
+        flex-direction:column;
+        text-align:center;
+        gap:40px;
+        padding:3rem 1rem;
+    }
+
+    .left-footer-part h1{
+        font-size:2.8rem;
+    }
+
+    .footer-card{
+        width:100%;
+    }
+
+    .footer-card h3{
+        font-size:1.8rem;
+    }
+
+    /* ===================
+       LAST FOOTER
+    =================== */
+
+    .footer-title h1{
+        font-size:2.2rem;
+    }
+
+    .last-footer-contianer{
+        flex-direction:column;
+        gap:15px;
+        text-align:center;
+    }
+}
+
+
+/* === All Css Done Here === */
+/* === That's it ==== */
